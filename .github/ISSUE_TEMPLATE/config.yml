@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Explorer (playground)
+    url: https://compliance.cerberus.cl/explorer
+    about: Prueba la plataforma sin escribir código.
+  - name: Documentación de la API
+    url: https://compliance.cerberus.cl/docs
+    about: Referencia REST /v1 y guías de uso.
+  - name: Contacto comercial / seguridad
+    url: mailto:contacto@cerberus.cl
+    about: Consultas de negocio o reportes de seguridad (no abras issue público).

@@ -1,0 +1,34 @@
+name: Reporte de bug
+description: Informa un comportamiento incorrecto
+labels: ["bug", "triage"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: ¿Qué pasó?
+      description: Describe el bug y qué esperabas que ocurriera.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Pasos para reproducir
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión / commit
+    validations:
+      required: false
+  - type: textarea
+    id: env
+    attributes:
+      label: Entorno
+      description: SO, versión de Python/Node, etc.
+    validations:
+      required: false
